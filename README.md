@@ -1,4 +1,4 @@
-## Hi there, I'm JP Del Mundo!👋
+## Hi there, I'm **JP Del Mundo**!👋
 
 
 <!-- **jp-delmundo/jp-delmundo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile. 
