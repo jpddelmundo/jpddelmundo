@@ -1,6 +1,8 @@
 ## Hi there, I'm **JP Del Mundo**!👋
 
 ### About me
+
+- I'm a database administrator with over 5 years of experience 
 <!-- **jp-delmundo/jp-delmundo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile. 
 
 
