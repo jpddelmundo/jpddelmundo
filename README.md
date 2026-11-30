@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!--
+
 **jp-delmundo/jp-delmundo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -13,6 +13,5 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=jpddelmundo&langs_count=4&theme=light_github)](https://github-stats-extended.vercel.app/api/top-langs?username=jpddelmundo&langs_count=4&theme=light_github)
